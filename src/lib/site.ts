@@ -3,9 +3,9 @@ import type { Education, Experience } from "@/types";
 export const siteConfig = {
   name: "Agustin Blaumann",
   initials: "Agustin",
-  url: "https://localhost:3000",
+  url: "https://agustinblaumann.vercel.app",
   description:
-    "Developer portfolio — systems engineering, AI tooling, and full-stack product work.",
+    "Selected software projects, experiments, and coursework by Agustin Blaumann.",
   nav: [
     { label: "Projects", href: "#projects" },
     { label: "Experience", href: "#experience" },
